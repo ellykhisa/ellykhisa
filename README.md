@@ -1,16 +1,42 @@
-## Hi there 👋
+ Hi there 👋
+ I'm Elly Khisa 👋
 
-<!--
-**ellykhisa/ellykhisa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **Masinde Muliro University of Science and Technology (MMUST)** based in Kakamega county, Kenya. I enjoy building clean, practical web applications—especially e-commerce platforms and marketplaces tailored for the Kenyan market.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tech Stack & Tools
+
+- **Frontend:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6)
+- **Backend & Database:** Node.js, Express, SQLite
+- **Languages:** C, C++, Java (OOP)
+- **Tools:** VS Code, Git, GitHub, GitHub Pages
+
+---
+
+🚀 Featured Projects
+
+- **[Naruh General Stores](https://github.com/ellykhisa/naruhstores)** — A hardware and construction materials storefront featuring KSh pricing, filterable catalog views, and a quote/requisition drawer with optional 16% VAT.
+- **YNELLY MOTORCARS Kenya (AutoVibe)** — A responsive car marketplace website where users can browse verified listings in Kenyan Shillings (Ksh), filter by body type and price, and upload vehicles directly in the browser.
+- **Tumaini Shop** — A custom e-commerce storefront prototype built with vanilla HTML, CSS, and JavaScript.
+
+---
+
+🌱 Currently Learning & Exploring
+
+- Full-stack web development with Node.js, Express, and SQLite
+- Mobile money integrations (M-Pesa STK Push)
+- Data structures, algorithms, and computer organization
+
+---
+
+⚡ Outside of Code
+
+When I'm not coding, you'll probably find me following **Premier League** football, **Formula 1**, or the **NBA**, keeping up with automotive builds, or listening to hip-hop.
+
+---
+
+### 📫 Connect with Me
+
+- **GitHub:** [@ellykhisa](https://github.com/ellykhisa)
+- **Instagram:** [@e11yk](https://www.instagram.com/e11yk/)
